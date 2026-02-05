@@ -1,4 +1,40 @@
-SpeechRecognition
-pyttsx3
-pyaudio
-requests
+Voice-Activated Personal Assistant (Python)
+📌 Project Overview
+
+This project implements a voice-activated personal assistant using Python that listens to user queries through a microphone, understands spoken commands, and responds using Windows’ native Text-to-Speech (TTS) system.
+The assistant is designed to work without any pre-defined fixed inputs, allowing users to ask natural questions in real time.
+
+The assistant supports multiple real-world functionalities such as fetching the current time, weather information for any city worldwide, news headlines, and Wikipedia-based factual answers.
+
+Key Features
+
+🎤 Speech Recognition with real-time voice input
+
+🗣️ Windows Native Text-to-Speech (SAPI) for stable audio output
+
+⏱ Listens for 5 seconds per query
+
+🔁 Interactive flow with continue / stop control
+
+🌍 Supports any city worldwide for weather queries
+
+📚 Dynamic Wikipedia-based knowledge responses
+
+📰 News and ⏰ Time information
+
+⚙️ Robust error handling to avoid crashes or freezes
+
+Tech Stack
+1. Programming Language: Python 3
+2. Speech Recognition: SpeechRecognition
+3. Text-to-Speech: pyttsx3 (Windows SAPI)
+4. Knowledge Source: wikipedia
+5. Weather API: wttr.in (no API key required)
+6. HTTP Requests: requests
+
+Future Enhancements
+1. GUI-based interface
+2. Wake-word detection
+3. Multi-language support
+4. Smart reminders and scheduling
+5. Integration with AI language models
